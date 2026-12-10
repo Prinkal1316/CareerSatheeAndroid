@@ -1,0 +1,6 @@
+{
+  "appId": "in.careersathee.studentdemo",
+  "appName": "CareerSathee Demo",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
